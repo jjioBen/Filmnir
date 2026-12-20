@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- الصفحة الرئيسية -->
+  <url>
+    <loc>https://filmnir.pages.dev/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://filmnir.pages.dev/000cf250b13c26cd90f3ba3845f8304c.png</image:loc>
+      <image:title>Filmnir - الشعار</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://filmnir.pages.dev/png1.png</image:loc>
+      <image:title>Filmnir - واجهة التطبيق الرئيسية</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://filmnir.pages.dev/png2.png</image:loc>
+      <image:title>Filmnir - واجهة الأفلام والمسلسلات</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://filmnir.pages.dev/png3.png</image:loc>
+      <image:title>Filmnir - تصفح المحتوى</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://filmnir.pages.dev/png4.png</image:loc>
+      <image:title>Filmnir - ميزات إضافية</image:title>
+    </image:image>
+  </url>
+
+  <!-- صفحة التوثيق -->
+  <url>
+    <loc>https://filmnir.pages.dev/doc.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://filmnir.pages.dev/png1.png</image:loc>
+      <image:title>Filmnir - لقطة من التطبيق</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://filmnir.pages.dev/png2.png</image:loc>
+      <image:title>Filmnir - واجهة داخل التطبيق</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://filmnir.pages.dev/png3.png</image:loc>
+      <image:title>Filmnir - عرض محتوى</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://filmnir.pages.dev/png4.png</image:loc>
+      <image:title>Filmnir - ميزة إضافية</image:title>
+    </image:image>
+  </url>
+
+</urlset>

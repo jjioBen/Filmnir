@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08080d">
+  <meta name="description" content="مشروعي الشخصي Filmnir: تطبيق لمتابعة الأفلام والمسلسلات بواجهة بسيطة، خالي من الإعلانات، ويشتغل على الهواتف والأجهزة اللوحية.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://filmnir.pages.dev/">
+  <link rel="icon" type="image/png" href="000cf250b13c26cd90f3ba3845f8304c.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:site_name" content="Filmnir">
+  <meta property="og:title" content="Filmnir | مشروعي لمتابعة الأفلام والمسلسلات">
+  <meta property="og:description" content="أهلاً بك في Filmnir. تطبيق صممته بنفسي لتجربة مشاهدة بسيطة وبدون إعلانات.">
+  <meta property="og:url" content="https://filmnir.pages.dev/">
+  <meta property="og:image" content="https://filmnir.pages.dev/png1.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Filmnir | تطبيق الأفلام والمسلسلات">
+  <meta name="twitter:description" content="اكتشف مميزات Filmnir وطريقة التثبيت وآخر التحديثات من المطور.">
+  <meta name="twitter:image" content="https://filmnir.pages.dev/png1.png">
+  <title>Filmnir | تطبيق الأفلام والمسلسلات للهواتف والأجهزة اللوحية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"SoftwareApplication",
+    "name":"Filmnir",
+    "applicationCategory":"EntertainmentApplication",
+    "operatingSystem":"Android",
+    "url":"https://filmnir.pages.dev/",
+    "description":"تطبيق لمتابعة الأفلام والمسلسلات بواجهة سهلة واحترافية، مع دعم الهواتف والأجهزة اللوحية وتحديثات مستمرة."
+  }
+  </script>
+  <style>
+    :root{--bg:#08080d;--panel:#14141d;--red:#ff2450;--red2:#c90037;--cyan:#00dce9;--text:#fff;--muted:#c2c1cc;--line:rgba(255,255,255,.11)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:140px}
+    body{margin:0;color:var(--text);background:radial-gradient(ellipse at 75% 8%,rgba(255,30,75,.19),transparent 35rem),radial-gradient(ellipse at 10% 50%,rgba(0,220,233,.08),transparent 30rem),var(--bg);font-family:"Tajawal",system-ui,sans-serif;line-height:1.8;padding-top:56px}
+    a{color:inherit;text-decoration:none}
+    img{display:block;max-width:100%}
+    .wrap{width:min(1120px,calc(100% - 34px));margin-inline:auto}
+
+    /* شريط علوي ثابت — مطابق للصفحة الرئيسية */
+    .topbar{position:fixed;top:0;left:0;right:0;z-index:100;height:56px;background:linear-gradient(180deg,#0b0b0b,#000);border-bottom:1px solid #1c1c1c;box-shadow:0 4px 18px #000a;font-family:Arial,Tahoma,sans-serif}
+    .topbar-inner{max-width:1100px;height:100%;margin:auto;padding:0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .topbar-brand{font-size:22px;font-weight:800;letter-spacing:.6px;color:#e50914;text-shadow:0 0 14px #e5091455,0 1px 2px #000;user-select:none}
+    .top-actions{display:flex;align-items:center;gap:8px}
+    .dl-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:120px;height:36px;padding:0 14px;border-radius:11px;background:linear-gradient(180deg,#ff2230,#c40812);color:#fff;font-size:13px;font-weight:800;letter-spacing:.2px;text-decoration:none;text-align:center;white-space:nowrap;box-shadow:0 4px 14px #e5091455,inset 0 1px 0 #ffffff33,0 0 0 1px #ff4753 inset;transition:transform .15s ease,box-shadow .2s ease;-webkit-tap-highlight-color:transparent;font-variant-numeric:tabular-nums;font-family:Arial,Tahoma,sans-serif}
+    .dl-btn:hover{transform:translateY(-1px);box-shadow:0 7px 20px #e5091477,inset 0 1px 0 #ffffff40,0 0 0 1px #ff5561 inset}
+    .dl-btn:active{transform:translateY(0)}
+    .dl-ico{width:15px;height:15px;flex:0 0 15px}
+    .dl-txt{display:inline-block;transition:filter .3s ease,opacity .3s ease,transform .3s ease}
+    .dl-btn.blurring .dl-txt{filter:blur(7px);opacity:.2;transform:scale(.96)}
+    .home-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:36px;padding:0 13px;border-radius:11px;background:rgba(255,255,255,.06);border:1px solid #3a3a3a;color:#eaeaea;font-size:13px;font-weight:800;letter-spacing:.2px;text-decoration:none;white-space:nowrap;transition:background .2s,border-color .2s,transform .15s;-webkit-tap-highlight-color:transparent;min-width:90px;font-family:Arial,Tahoma,sans-serif}
+    .home-btn:hover{background:rgba(255,255,255,.12);border-color:#e50914;transform:translateY(-1px)}
+    .home-btn:active{transform:translateY(0)}
+    .home-ico{width:14px;height:14px;flex:0 0 14px}
+    .home-txt{display:inline-block;transition:filter .3s ease,opacity .3s ease,transform .3s ease}
+    .home-btn.blurring .home-txt{filter:blur(7px);opacity:.2;transform:scale(.96)}
+    @media(max-width:380px){.dl-btn{min-width:104px;padding:0 10px}.home-btn{padding:0 10px;min-width:80px}}
+
+    /* شريط التنقل الداخلي لصفحة doc — أسفل الشريط العلوي */
+    .nav{position:sticky;top:56px;z-index:30;background:rgba(8,8,13,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line);font-family:"Tajawal",system-ui,sans-serif}
+    .navin{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:10px;font-size:1.6rem;font-weight:900;direction:ltr}
+    .brand img{width:44px;height:44px;object-fit:cover;border-radius:50%}
+    .brand span{color:var(--red)}
+    .navlinks{display:flex;gap:22px;color:var(--muted);font-weight:700}
+    .navlinks a:hover{color:#fff}
+    .telegram{display:inline-flex;align-items:center;gap:9px;padding:10px 18px;border:1px solid rgba(0,220,233,.35);border-radius:999px;color:var(--cyan);font-weight:800}
+
+    .hero{padding:70px 0 54px}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px;perspective:1000px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 15px;border:1px solid rgba(255,36,80,.35);background:rgba(255,36,80,.1);border-radius:999px;color:#ff9caf;font-weight:800;box-shadow:0 4px 15px rgba(255,36,80,0.15)}
+    h1{font-size:clamp(3.1rem,7vw,5.7rem);line-height:1.1;margin:16px 0 4px;font-weight:900;direction:ltr;text-align:right;text-shadow:3px 3px 10px rgba(0,0,0,0.8)}
+    h1 span{color:var(--red);text-shadow:3px 3px 15px rgba(255,36,80,0.4)}
+    .english{font:700 .9rem system-ui;letter-spacing:3px;color:#92919e;direction:ltr}
+    .lead{font-size:clamp(1.12rem,2.2vw,1.4rem);color:#f1eff5;margin:22px 0 12px}
+    .intro{font-size:1.08rem;color:var(--muted);margin:0}
+    .chips{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0}
+    .chip{border:1px solid var(--line);background:rgba(255,255,255,.045);padding:6px 12px;border-radius:999px;color:#e6e5ec;font-weight:700;font-size:.92rem;transition:transform 0.2s}
+    .chip:hover{transform:translateY(-2px)}
+    .chip i{color:var(--cyan);margin-left:5px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+    .btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;padding:14px 23px;border-radius:999px;font-weight:900;transition:all 0.3s ease}
+    .primary{background:linear-gradient(110deg,var(--red),var(--red2));box-shadow:0 12px 32px rgba(255,36,80,.25)}
+    .primary:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 15px 40px rgba(255,36,80,.4)}
+    .secondary{border:1px solid var(--line);background:rgba(255,255,255,.05)}
+    .secondary:hover{background:rgba(255,255,255,.1);transform:translateY(-3px)}
+    .phone-area{display:flex;justify-content:center;align-items:center;position:relative;min-width:0;padding:15px;perspective:1200px}
+    .phone-glow{position:absolute;inset:12%;border-radius:50%;background:rgba(255,36,80,.2);filter:blur(65px)}
+    .phone{position:relative;width:min(320px,78vw);aspect-ratio:9/19.2;padding:10px;border-radius:48px;background:linear-gradient(145deg,#555560,#111118 25%,#383842 75%,#09090e);box-shadow:-20px 35px 90px #000d,-10px 0 0 2px #ffffff15,0 0 55px #ff24502b;transform:rotateY(-15deg) rotateX(5deg);animation:float 6s ease-in-out infinite}
+    .phone:before{content:"";position:absolute;z-index:4;top:16px;left:50%;transform:translateX(-50%);width:34%;height:22px;background:#030306;border-radius:20px;box-shadow:inset 0 2px 5px rgba(255,255,255,0.1)}
+    .screen{height:100%;width:100%;position:relative;overflow:hidden;border-radius:39px;background:#050507;box-shadow:inset 0 0 20px rgba(0,0,0,0.8)}
+    .slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.035);transition:opacity .9s ease,transform 1.4s ease}
+    .slide.active{opacity:1;transform:scale(1)}
+    .dots{position:absolute;z-index:5;bottom:13px;left:0;right:0;display:flex;justify-content:center;gap:8px}
+    .dots button{width:8px;height:8px;padding:0;border:0;border-radius:50%;background:#ffffff77;cursor:pointer}
+    .dots button[aria-current="true"]{width:23px;border-radius:9px;background:var(--red)}
+    @keyframes float{0%,100%{translate:0 0}50%{translate:0 -15px}}
+    .caption{text-align:center;color:var(--muted);margin-top:18px;font-weight:700}
+    .section{padding:66px 0}
+    .sectionhead{text-align:center;max-width:760px;margin:0 auto 32px}
+    h2{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.25;margin:0 0 12px;text-shadow:2px 2px 5px rgba(0,0,0,0.5)}
+    h2 span{color:var(--red)}
+    .sectionhead p{color:var(--muted);font-size:1.08rem;margin:0}
+    .featuregrid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;perspective:1000px}
+    .card{padding:25px;border:1px solid var(--line);border-radius:23px;background:linear-gradient(145deg,#ffffff0e,#ffffff04);transition:transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s;transform-style:preserve-3d}
+    .card:hover{transform:translateY(-8px) rotateX(4deg) rotateY(2deg);box-shadow:-10px 15px 30px rgba(0,0,0,0.5);border-color:rgba(255,36,80,0.3)}
+    .card i{font-size:1.8rem;color:var(--red);margin-bottom:12px;transform:translateZ(20px)}
+    .card h3{font-size:1.25rem;margin:0 0 6px;transform:translateZ(15px)}
+    .card p{color:var(--muted);margin:0;transform:translateZ(10px)}
+    .aboutbox{max-width:900px;margin:auto;padding:26px;border:1px solid rgba(0,220,233,.2);border-radius:22px;background:rgba(0,220,233,.045);color:var(--muted);box-shadow:0 10px 30px rgba(0,0,0,0.3)}
+    .aboutbox strong{color:#fff}
+    .faq{max-width:850px;margin:auto}
+    details{padding:17px 20px;margin:11px 0;background:var(--panel);border:1px solid var(--line);border-radius:16px;transition:box-shadow 0.3s}
+    details:hover{box-shadow:0 5px 15px rgba(0,0,0,0.3)}
+    summary{cursor:pointer;font-weight:800}
+    details p{color:var(--muted);margin-bottom:0}
+    footer{border-top:1px solid var(--line);padding:42px 0;text-align:center;color:var(--muted)}
+    .contacts{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:20px 0}
+    .contacts a{padding:9px 16px;border:1px solid var(--line);border-radius:999px;transition:transform 0.2s}
+    .contacts a:hover{transform:translateY(-2px);background:rgba(255,255,255,0.05)}
+    :focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+    @media(max-width:820px){.hero-grid{grid-template-columns:1fr;gap:35px}.hero-copy{text-align:center}.english{text-align:center}.chips,.actions{justify-content:center}.featuregrid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}.phone{transform:none;box-shadow:0 35px 90px #000c,0 0 0 2px #ffffff22,0 0 55px #ff24502b}}
+    @media(max-width:540px){.hero{padding-top:48px}.featuregrid{grid-template-columns:1fr}.navin{min-height:66px}.telegram{font-size:.88rem;padding:8px 12px}.phone{width:min(285px,78vw)}.btn{width:100%}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.phone{animation:none}.slide{transition:none}.card:hover,.chip:hover,.primary:hover,.secondary:hover,.contacts a:hover{transform:none}}
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-brand">Filmnir</div>
+    <div class="top-actions">
+      <a class="dl-btn" id="dlBtn" href="FilmnirApp.apk" download="FilmnirApp.apk">
+        <svg class="dl-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/></svg>
+        <span class="dl-txt" id="dlTxt">Download</span>
+      </a>
+      <a class="home-btn" id="homeBtn" href="index.html" aria-label="الرئيسية">
+        <svg class="home-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12 12 3l9 9"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>
+        <span class="home-txt" id="homeTxt">Home</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<nav class="nav" aria-label="القائمة الرئيسية">
+  <div class="wrap navin">
+    <a class="brand" href="#top" aria-label="Filmnir"><img src="000cf250b13c26cd90f3ba3845f8304c.png" alt="">Film<span>nir</span></a>
+    <div class="navlinks"><a href="#about">عن التطبيق</a><a href="#features">المميزات</a><a href="#screens">صور التطبيق</a><a href="#faq">الأسئلة</a></div>
+    <a class="telegram" href="https://t.me/Filmnir" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-telegram"></i> قناة التحديثات</a>
+  </div>
+</nav>
+
+<main>
+  <header class="hero wrap" id="top">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><i class="fa-solid fa-code"></i> مشروعي الشخصي</span>
+        <h1><span>Film</span>nir</h1>
+        <div class="english">MOVIES &amp; SERIES EXPERIENCE</div>
+        <p class="lead">أهلاً بك في Filmnir. هذا التطبيق اللي اشتغلت عليه بنفسي عشان يقدم لك تجربة ترفيهية بسيطة وسريعة في مكان واحد.</p>
+        <p class="intro">حاولت قدر الإمكان أبتعد عن التعقيد. تفتح التطبيق، تتصفح الأفلام والمسلسلات، وتختار اللي يعجبك من جوالك أو تابلتك. أنا مستمر في التحديثات عشان أضيف مميزات جديدة وأحسن الأداء.</p>
+        <div class="chips">
+          <span class="chip"><i class="fa-solid fa-ban"></i> بدون إعلانات مزعجة</span>
+          <span class="chip"><i class="fa-solid fa-wallet"></i> مجاني بالكامل</span>
+          <span class="chip"><i class="fa-solid fa-mobile-screen"></i> متوافق مع الأندرويد</span>
+          <span class="chip"><i class="fa-solid fa-code-branch"></i> تحديثات مني شخصياً</span>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="FilmnirApp.apk" download="FilmnirApp.apk"><i class="fa-solid fa-download"></i> تحميل التطبيق (APK)</a>
+          <a class="btn secondary" href="https://t.me/Filmnir" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-telegram"></i> قناة التحديثات</a>
+        </div>
+      </div>
+
+      <div class="phone-area" id="screens">
+        <div class="phone-glow" aria-hidden="true"></div>
+        <div class="phone" aria-label="معاينة متحركة لواجهات تطبيق Filmnir">
+          <div class="screen" id="filmSlider">
+            <img class="slide active" src="png1.png" alt="واجهة تطبيق Filmnir الرئيسية" fetchpriority="high">
+            <img class="slide" src="png2.png" alt="واجهة أخرى من تطبيق Filmnir" loading="lazy">
+            <img class="slide" src="png3.png" alt="عرض محتوى تطبيق Filmnir" loading="lazy">
+            <img class="slide" src="png4.png" alt="ميزات إضافية في تطبيق Filmnir" loading="lazy">
+            <div class="dots" id="sliderDots" aria-label="اختيار صورة المعاينة"></div>
+          </div>
+        </div>
+        <div class="caption">لقطات من داخل التطبيق</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section wrap" id="about">
+    <div class="sectionhead">
+      <h2>ما هو <span>Filmnir</span>؟</h2>
+      <p>باختصار، هو مشروعي اللي صممته عشان يسهل عليك اكتشاف ومتابعة الأفلام والمسلسلات. الواجهة نظيفة ومريحة للعين على شاشات الجوال والأجهزة اللوحية.</p>
+    </div>
+  </section>
+
+  <section class="section wrap" id="features">
+    <div class="sectionhead">
+      <h2>مميزات <span>اشتغلت عليها</span></h2>
+      <p>أهم الأشياء اللي ركزت عليها عشان تطلع التجربة ممتازة.</p>
+    </div>
+    <div class="featuregrid">
+      <article class="card"><i class="fa-solid fa-film"></i><h3>مكتبة أفلام ومسلسلات</h3><p>جمعت لك مجموعة منوعة من الأعمال، تتصفحها بسهولة وتختار اللي يناسب ذوقك.</p></article>
+      <article class="card"><i class="fa-solid fa-rectangle-ad"></i><h3>خالي من الإعلانات</h3><p>من أول يوم حطيت في بالي إن التجربة تكون نظيفة. حالياً التطبيق بدون أي إعلانات مزعجة تقطع عليك المتعة.</p></article>
+      <article class="card"><i class="fa-solid fa-hand-pointer"></i><h3>سهل ومباشر</h3><p>الواجهة مرتبة بشكل يخليك توصل للقسم اللي تبيه بضغطة زر، بدون لف ودوران أو تعقيد.</p></article>
+      <article class="card"><i class="fa-solid fa-mobile-screen-button"></i><h3>لكل أجهزة الأندرويد</h3><p>برمجت التطبيق عشان يشتغل بسلاسة على معظم أجهزة الأندرويد، سواء جوال أو تابلت.</p></article>
+      <article class="card"><i class="fa-solid fa-arrows-rotate"></i><h3>تطوير مستمر</h3><p>أنا مستمر في تطويره، وأضيف تحسينات على فترات عشان التجربة تظل ممتازة وبدون مشاكل.</p></article>
+      <article class="card"><i class="fa-solid fa-download"></i><h3>تثبيت مباشر</h3><p>تقدر تحمله وتثبته بسهولة من هنا. تأكد بس إن جهازك يدعم الإصدار قبل التثبيت.</p></article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="faq">
+    <div class="sectionhead"><h2>أسئلة <span>يسألها الناس</span></h2><p>جمعت لكم أكثر الأسئلة اللي توصلني عن التطبيق.</p></div>
+    <div class="faq">
+      <details><summary>شو هو تطبيق Filmnir؟</summary><p>هو تطبيق ترفيهي طورته بنفسي عشان يسهل عليك متابعة الأفلام والمسلسلات بواجهة بسيطة.</p></details>
+      <details><summary>هل التطبيق مجاني؟</summary><p>نعم، مجاني بالكامل وبدون أي اشتراكات أو رسوم مخفية.</p></details>
+      <details><summary>هل فيه إعلانات؟</summary><p>لا، حالياً النسخة خالية تماماً من الإعلانات المزعجة، وأتمنى أن تظل كذا دايماً.</p></details>
+      <details><summary>على أي أجهزة يشتغل؟</summary><p>موجه لأجهزة الأندرويد المتوافقة، سواء كنت تستخدم جوال أو جهاز لوحي (تابلت).</p></details>
+      <details><summary>كيف أتابع التحديثات؟</summary><p>كل جديد وتحديث أنزله في قناتي على التليجرام، تابعها عشان يوصلك التحديث أول بأول.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>تابع <span style="color:var(--red)">التحديثات</span></h2>
+    <p>كل جديد وتحديث أنزله في قناتي على التليجرام، تابعها عشان يوصلك التحديث أول بأول.</p>
+    <div class="contacts">
+      <a href="https://t.me/Filmnir" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-telegram"></i> قناة التحديثات</a>
+    </div>
+    <small>© <span id="year">2026</span> Filmnir — صنع بشغف.</small>
+  </div>
+</footer>
+
+<script>
+  (() => {
+    const slider = document.getElementById('filmSlider');
+    if (!slider) return;
+    const slides = Array.from(slider.querySelectorAll('.slide'));
+    const dotsWrap = document.getElementById('sliderDots');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let current = 0;
+    let timer = null;
+
+    slides.forEach((slide, index) => {
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('aria-label', `عرض الصورة ${index + 1}`);
+      dot.setAttribute('aria-current', index === 0 ? 'true' : 'false');
+      dot.addEventListener('click', () => { show(index); restart(); });
+      dotsWrap.appendChild(dot);
+    });
+
+    const dots = Array.from(dotsWrap.querySelectorAll('button'));
+    function show(index) {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => slide.classList.toggle('active', i === current));
+      dots.forEach((dot, i) => dot.setAttribute('aria-current', i === current ? 'true' : 'false'));
+    }
+    function stop() { if (timer) window.clearInterval(timer); timer = null; }
+    function start() {
+      if (reduceMotion || slides.length < 2 || timer) return;
+      timer = window.setInterval(() => show(current + 1), 4200);
+    }
+    function restart() { stop(); start(); }
+    slider.addEventListener('mouseenter', stop);
+    slider.addEventListener('mouseleave', start);
+    slider.addEventListener('focusin', stop);
+    slider.addEventListener('focusout', start);
+    document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
+    start();
+    document.getElementById('year').textContent = new Date().getFullYear();
+  })();
+
+  /* زر التحميل: تبديل النص بتأثير ضبابي */
+  (function(){
+    const btn=document.getElementById('dlBtn'), txt=document.getElementById('dlTxt');
+    if(!btn||!txt) return;
+    const labels=['Download','تحميل'];
+    let idx=0;
+    setInterval(()=>{
+      btn.classList.add('blurring');
+      setTimeout(()=>{idx=1-idx;txt.textContent=labels[idx];btn.classList.remove('blurring');},300);
+    },3000);
+  })();
+
+  /* زر الرئيسية: تبديل النص بين Home والرئيسية */
+  (function(){
+    const btn=document.getElementById('homeBtn'), txt=document.getElementById('homeTxt');
+    if(!btn||!txt) return;
+    const labels=['Home','الرئيسية'];
+    let idx=0;
+    setInterval(()=>{
+      btn.classList.add('blurring');
+      setTimeout(()=>{idx=1-idx;txt.textContent=labels[idx];btn.classList.remove('blurring');},300);
+    },3000);
+  })();
+</script>
+</body>
+</html>
